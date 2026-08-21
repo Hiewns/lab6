@@ -13,22 +13,10 @@ function SubjectDetail() {
         s => String(s.id) === String(id)
     )
 
-    if (!subject) {
-        return (
-            <Container className="mt-5">
-                <h3>Subject not found</h3>
-
-                <Button onClick={() => navigate('/syllabus')}>
-                    Back to list
-                </Button>
-            </Container>
-        )
-    }
-
     return (
         <Container fluid>
             <Row>
-                <Navbar>
+                <Navbar style={{padding:'10px'}}>
                     <Navbar.Brand>
                         <h2>Subject Detail Management</h2>
                     </Navbar.Brand>
